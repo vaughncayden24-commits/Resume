@@ -36,7 +36,7 @@ export default function Experience() {
             Work History
           </p>
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-3">
-            Work Experience
+            Vocational Training & Preparation
           </h2>
           <div className="w-12 h-1 bg-teal-500 rounded-full" />
         </div>
